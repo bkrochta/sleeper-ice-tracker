@@ -368,7 +368,7 @@
           "nfl_team": "DAL",
           "points": 0.0,
           "player_id": "8137",
-          "completed": false
+          "completed": true
         },
         {
           "owner": "CEEJDUDE",
@@ -378,7 +378,7 @@
           "nfl_team": "NE",
           "points": -5.0,
           "player_id": "NE",
-          "completed": false
+          "completed": true
         }
       ],
       "empty_slots": [],
@@ -394,7 +394,7 @@
           "nfl_team": "NYJ",
           "points": 0.0,
           "player_id": "13276",
-          "completed": false
+          "completed": true
         }
       ],
       "empty_slots": [],
@@ -410,7 +410,7 @@
           "nfl_team": "MIN",
           "points": 0.0,
           "player_id": "MIN",
-          "completed": false
+          "completed": true
         },
         {
           "owner": "kevinchiat",
@@ -420,7 +420,7 @@
           "nfl_team": "WAS",
           "points": 0.0,
           "player_id": "8136",
-          "completed": false
+          "completed": true
         }
       ],
       "empty_slots": [],
