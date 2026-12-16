@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-10T02:09:43.909617+00:00",
+  "updated_at": "2026-12-16T06:53:54.164680+00:00",
   "season": "2026",
-  "current_week": 14,
+  "current_week": 15,
   "display_week": 14,
   "season_type": "regular",
   "league_id": "1389722302718947328",
@@ -17,7 +17,8 @@
     9,
     10,
     11,
-    13
+    13,
+    14
   ],
   "history": {
     "1": {
@@ -429,6 +430,57 @@
     "13": {
       "ices": [],
       "empty_slots": [],
+      "finalized": true
+    },
+    "14": {
+      "ices": [
+        {
+          "owner": "bkrochta",
+          "roster_id": 6,
+          "player": "DeVonta Smith",
+          "position": "WR",
+          "nfl_team": "PHI",
+          "points": 0.0,
+          "player_id": "7525",
+          "completed": false
+        },
+        {
+          "owner": "graywhite4",
+          "roster_id": 8,
+          "player": "Chicago Bears",
+          "position": "DEF",
+          "nfl_team": "CHI",
+          "points": 0.0,
+          "player_id": "CHI",
+          "completed": false
+        },
+        {
+          "owner": "CEEJDUDE",
+          "roster_id": 7,
+          "slot": 2,
+          "reason": "Empty starter slot"
+        },
+        {
+          "owner": "CEEJDUDE",
+          "roster_id": 7,
+          "slot": 3,
+          "reason": "Empty starter slot"
+        }
+      ],
+      "empty_slots": [
+        {
+          "owner": "CEEJDUDE",
+          "roster_id": 7,
+          "slot": 2,
+          "reason": "Empty starter slot"
+        },
+        {
+          "owner": "CEEJDUDE",
+          "roster_id": 7,
+          "slot": 3,
+          "reason": "Empty starter slot"
+        }
+      ],
       "finalized": true
     }
   }
