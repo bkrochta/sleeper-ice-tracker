@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-16T20:41:01.464054+00:00",
+  "updated_at": "2026-12-22T20:13:46.691436+00:00",
   "season": "2026",
-  "current_week": 15,
+  "current_week": 16,
   "display_week": 15,
   "season_type": "regular",
   "league_id": "1389722302718947328",
@@ -18,7 +18,8 @@
     10,
     11,
     13,
-    14
+    14,
+    15
   ],
   "history": {
     "1": {
@@ -452,6 +453,67 @@
           "nfl_team": "CHI",
           "points": 0.0,
           "player_id": "CHI",
+          "completed": false
+        },
+        {
+          "owner": "CEEJDUDE",
+          "roster_id": 7,
+          "slot": 2,
+          "reason": "Empty starter slot"
+        },
+        {
+          "owner": "CEEJDUDE",
+          "roster_id": 7,
+          "slot": 3,
+          "reason": "Empty starter slot"
+        }
+      ],
+      "empty_slots": [
+        {
+          "owner": "CEEJDUDE",
+          "roster_id": 7,
+          "slot": 2,
+          "reason": "Empty starter slot"
+        },
+        {
+          "owner": "CEEJDUDE",
+          "roster_id": 7,
+          "slot": 3,
+          "reason": "Empty starter slot"
+        }
+      ],
+      "finalized": true
+    },
+    "15": {
+      "ices": [
+        {
+          "owner": "0xTSPoon",
+          "roster_id": 1,
+          "player": "Mike Gesicki",
+          "position": "TE",
+          "nfl_team": "CIN",
+          "points": 0.0,
+          "player_id": "4993",
+          "completed": false
+        },
+        {
+          "owner": "0xTSPoon",
+          "roster_id": 1,
+          "player": "Chris Boswell",
+          "position": "K",
+          "nfl_team": "PIT",
+          "points": 0.0,
+          "player_id": "1945",
+          "completed": false
+        },
+        {
+          "owner": "CEEJDUDE",
+          "roster_id": 7,
+          "player": "Drake London",
+          "position": "WR",
+          "nfl_team": "ATL",
+          "points": 0.0,
+          "player_id": "8112",
           "completed": false
         },
         {
