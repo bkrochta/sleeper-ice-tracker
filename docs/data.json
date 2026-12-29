@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-23T18:33:06.137303+00:00",
+  "updated_at": "2026-12-29T21:04:13.858076+00:00",
   "season": "2026",
-  "current_week": 16,
+  "current_week": 17,
   "display_week": 16,
   "season_type": "regular",
   "league_id": "1389722302718947328",
@@ -19,7 +19,8 @@
     11,
     13,
     14,
-    15
+    15,
+    16
   ],
   "history": {
     "1": {
@@ -543,6 +544,32 @@
           "reason": "Empty starter slot"
         }
       ],
+      "finalized": true
+    },
+    "16": {
+      "ices": [
+        {
+          "owner": "0xTSPoon",
+          "roster_id": 1,
+          "player": "Chris Boswell",
+          "position": "K",
+          "nfl_team": "PIT",
+          "points": -1.5,
+          "player_id": "1945",
+          "completed": false
+        },
+        {
+          "owner": "zrek",
+          "roster_id": 5,
+          "player": "Mike Evans",
+          "position": "WR",
+          "nfl_team": "SF",
+          "points": 0.0,
+          "player_id": "2216",
+          "completed": false
+        }
+      ],
+      "empty_slots": [],
       "finalized": true
     }
   }
